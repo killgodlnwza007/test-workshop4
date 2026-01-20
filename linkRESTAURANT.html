@@ -1,1 +1,121 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>รวมร้านอาหารในเชียงใหม่🔪🥩</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+        .card:hover {
+            transform: scale(1.04);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 12px 14px;
+        }
+        .card-content h2 {
+            margin: 0 0 8px;
+            font-size: 20px;
+            color: #333;
+        }
+        .card-content p {
+            margin: 6px 0;
+            color: #555;
+            font-size: 14px;
+        }
+        .card-content button {
+            margin-top: 10px;
+            padding: 8px 14px;
+            border: none;
+            background: #007bff;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .card-content button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
 
+<body>
+
+    <h1>🍽️ ร้านอาหารน่าสนใจในเชียงใหม่</h1>
+
+    <div class="grid">
+
+        <!-- ร้านที่ 1 -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg" alt="ข้าวซอยนิมมาน">
+            <div class="card-content">
+                <h2>🍜 ข้าวซอยนิมมาน</h2>
+                <p>ข้าวซอยต้นตำรับ ย่านนิมมาน รีวิวดี น้ำแกงเข้มข้น</p>
+                <button onclick="openLink('https://goo.gl/maps/example1')">ดูร้าน</button>
+            </div>
+        </div>
+
+        <!-- ร้านที่ 2 -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="ข้าวซอยลำดวนฟ้าฮ่าม">
+            <div class="card-content">
+                <h2>🍲 ข้าวซอยลำดวนฟ้าฮ่าม</h2>
+                <p>ร้านข้าวซอยเก่าแก่ คนแน่นตลอดวัน น้ำแกงเข้มข้น</p>
+                <button onclick="openLink('https://goo.gl/maps/example2')">ดูร้าน</button>
+            </div>
+        </div>
+
+        <!-- ร้านที่ 3 -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" alt="Ginger Farm Kitchen">
+            <div class="card-content">
+                <h2>🌿 Ginger Farm Kitchen</h2>
+                <p>อาหารไทยฟิวชั่น ใช้วัตถุดิบสดจากฟาร์ม</p>
+                <button onclick="openLink('https://goo.gl/maps/example3')">ดูร้าน</button>
+            </div>
+        </div>
+
+        <!-- ร้านที่ 4 -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg" alt="ร้านกาแฟและอาหาร">
+            <div class="card-content">
+                <h2>☕ Cafe & Bistro</h2>
+                <p>คาเฟ่ & อาหารว่าง บรรยากาศชิลล์</p>
+                <button onclick="openLink('https://goo.gl/maps/example4')">ดูร้าน</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function openLink(url) {
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+
+</html>
